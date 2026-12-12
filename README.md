@@ -99,6 +99,4 @@ Internal planning documentation (`docs/`), local image fallback assets (`public/
 
 ---
 
-## License
 
-MIT
