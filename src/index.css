@@ -1,0 +1,147 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/typography.css";
+@import "./styles/global.css";
+@import "./styles/experience.css";
+
+@custom-variant dark (&:is(.dark *));
+
+
+
+:root,
+.dark {
+  color-scheme: dark;
+
+  /* Core surfaces */
+  --void: #050509;
+  --deep-surface: #17152b;
+
+  /* Brand palette */
+  --energy-violet: #7863ce;
+  --lavender: #b8a9ff;
+  --signal-cyan: #42c9e8;
+  --ice: #d9e6ff;
+
+  /* Typography colours */
+  --text-primary: #ffffff;
+  --text-muted: #777785;
+
+  /* shadcn semantic tokens */
+  --background: var(--void);
+  --foreground: var(--text-primary);
+
+  --card: var(--deep-surface);
+  --card-foreground: var(--text-primary);
+
+  --popover: var(--deep-surface);
+  --popover-foreground: var(--text-primary);
+
+  --primary: var(--energy-violet);
+  --primary-foreground: #ffffff;
+
+  --secondary: var(--deep-surface);
+  --secondary-foreground: var(--ice);
+
+  --muted: var(--deep-surface);
+  --muted-foreground: var(--text-muted);
+
+  --accent: var(--deep-surface);
+  --accent-foreground: var(--lavender);
+
+  --destructive: #f87171;
+
+  --border: rgb(184 169 255 / 16%);
+  --input: rgb(184 169 255 / 20%);
+  --ring: var(--energy-violet);
+
+  /* Chart colours */
+  --chart-1: var(--energy-violet);
+  --chart-2: var(--signal-cyan);
+  --chart-3: var(--lavender);
+  --chart-4: var(--ice);
+  --chart-5: var(--text-muted);
+
+  /* Geometry */
+  --radius: 0rem;
+
+  /* Sidebar */
+  --sidebar: var(--deep-surface);
+  --sidebar-foreground: var(--text-primary);
+  --sidebar-primary: var(--energy-violet);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--void);
+  --sidebar-accent-foreground: var(--lavender);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--energy-violet);
+}
+
+/* ==========================================
+   TAILWIND CSS V4 — THEME MAPPING
+   ========================================== */
+
+@theme inline {
+  /* Semantic colours */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* THE LIVING VOID brand utilities */
+  --color-void: var(--void);
+  --color-deep-surface: var(--deep-surface);
+
+  --color-energy-violet: var(--energy-violet);
+  --color-lavender: var(--lavender);
+  --color-signal-cyan: var(--signal-cyan);
+  --color-ice: var(--ice);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+
+  /* Charts */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Radius scale */
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Sidebar */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}

@@ -1,0 +1,49 @@
+# Dependencies & Build Outputs
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & Temp Artifacts
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+tmp/
+scratch/
+
+# Test & Verification Outputs
+test-results/
+playwright-report/
+blob-report/
+.playwright-mcp/
+coverage/
+
+# Non-Runtime Documentation & Local Media/Image Assets
+/docs/
+docs/
+docs/**
+/doc/
+public/images/
+public/images/**
+.planning/
+
+# Editor & OS Files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
